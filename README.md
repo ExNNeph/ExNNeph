@@ -77,7 +77,6 @@ Each README has screenshots, a step-by-step guide to run it locally, the eval re
 - ⬆️ Pushed to [python-learning-path](https://github.com/ExNNeph/python-learning-path) · 2026-10-31
 - 🎉 Published [python-learning-path](https://github.com/ExNNeph/python-learning-path) · 2026-10-30
 - 🎉 Published [lora-clauses](https://github.com/ExNNeph/lora-clauses) · 2026-10-30
-- 🎉 Published [ops-agent](https://github.com/ExNNeph/ops-agent) · 2026-10-29
 <!--END_SECTION:activity-->
 
 ### Contributions
